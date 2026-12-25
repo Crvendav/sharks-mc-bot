@@ -1,0 +1,38 @@
+{
+  "name": "sharks-mc-bot",
+  "version": "1.0.0",
+  "description": "Discord bot",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "bot": "node bot/src/index.js",
+    "api": "node backend/src/index.js",
+    "deploy": "node bot/src/deploy-commands.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Crvendav/sharks-mc-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Crvendav/sharks-mc-bot/issues"
+  },
+  "homepage": "https://github.com/Crvendav/sharks-mc-bot#readme",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "nodemon": "^3.1.14",
+    "vite": "^8.4.5"
+  }
+}
